@@ -57,3 +57,11 @@ Bu proje, bir ESP32 mikrodenetleyici ve HC-SR04 ultrasonik sensör kullanarak me
 This project is open-source. Feel free to use and improve it!
 Bu proje açık kaynaklıdır. Kullanmaktan ve geliştirmekten çekinmeyin!
 
+<p align="center">
+  <img width="280" alt="yesil" src="https://github.com/user-attachments/assets/649db99d-bc11-4255-a3b8-12dddf739cd1" />
+  <img width="280" alt="sari" src="https://github.com/user-attachments/assets/abc4cdec-26b9-4486-b204-7fbe89ae064e" />
+  <img width="280" alt="kirmizi" src="https://github.com/user-attachments/assets/bfb69c06-1fea-4b2c-bc7a-cb69a1e2e211" />
+</p>
+
+
+
